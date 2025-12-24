@@ -1,0 +1,170 @@
+{
+    "convolution.wrapped_features_0": {
+        "forward": 6.156287908554077,
+        "backward": 0.0071199999656528234,
+        "param": 7168,
+        "output": 822083584
+    },
+    "convolution.wrapped_features_2": {
+        "forward": 11.64024019241333,
+        "backward": 25.13868808746338,
+        "param": 147712,
+        "output": 822083584
+    },
+    "features.4": {
+        "forward": 2.2214720249176025,
+        "backward": 4.792831897735596,
+        "param": 0,
+        "output": 205520896
+    },
+    "convolution.wrapped_features_5": {
+        "forward": 4.6832640171051025,
+        "backward": 10.29630422592163,
+        "param": 295424,
+        "output": 411041792
+    },
+    "convolution.wrapped_features_7": {
+        "forward": 7.010224103927612,
+        "backward": 14.98419189453125,
+        "param": 590336,
+        "output": 411041792
+    },
+    "features.9": {
+        "forward": 1.0617759823799133,
+        "backward": 2.4355839490890503,
+        "param": 0,
+        "output": 102760448
+    },
+    "convolution.wrapped_features_10": {
+        "forward": 3.1492159366607666,
+        "backward": 6.8044798374176025,
+        "param": 1180672,
+        "output": 205520896
+    },
+    "convolution.wrapped_features_12": {
+        "forward": 5.002752065658569,
+        "backward": 11.156479835510254,
+        "param": 2360320,
+        "output": 205520896
+    },
+    "convolution.wrapped_features_14": {
+        "forward": 5.0032641887664795,
+        "backward": 11.419136047363281,
+        "param": 2360320,
+        "output": 205520896
+    },
+    "convolution.wrapped_features_16": {
+        "forward": 5.025279998779297,
+        "backward": 11.304448127746582,
+        "param": 2360320,
+        "output": 205520896
+    },
+    "features.18": {
+        "forward": 0.5319679975509644,
+        "backward": 1.2492159605026245,
+        "param": 0,
+        "output": 51380224
+    },
+    "convolution.wrapped_features_19": {
+        "forward": 2.424320101737976,
+        "backward": 5.264895915985107,
+        "param": 4720640,
+        "output": 102760448
+    },
+    "convolution.wrapped_features_21": {
+        "forward": 4.394495964050293,
+        "backward": 7.734272003173828,
+        "param": 9439232,
+        "output": 102760448
+    },
+    "convolution.wrapped_features_23": {
+        "forward": 4.415488004684448,
+        "backward": 7.7557759284973145,
+        "param": 9439232,
+        "output": 102760448
+    },
+    "convolution.wrapped_features_25": {
+        "forward": 4.567456007003784,
+        "backward": 7.771647930145264,
+        "param": 9439232,
+        "output": 102760448
+    },
+    "features.27": {
+        "forward": 0.2836799919605255,
+        "backward": 0.6721599996089935,
+        "param": 0,
+        "output": 25690112
+    },
+    "convolution.wrapped_features_28": {
+        "forward": 1.223680019378662,
+        "backward": 2.5195521116256714,
+        "param": 9439232,
+        "output": 25690112
+    },
+    "convolution.wrapped_features_30": {
+        "forward": 1.2190399765968323,
+        "backward": 2.5205119848251343,
+        "param": 9439232,
+        "output": 25690112
+    },
+    "convolution.wrapped_features_32": {
+        "forward": 1.214352011680603,
+        "backward": 2.5333759784698486,
+        "param": 9439232,
+        "output": 25690112
+    },
+    "convolution.wrapped_features_34": {
+        "forward": 1.2154880166053772,
+        "backward": 2.5400320291519165,
+        "param": 9439232,
+        "output": 25690112
+    },
+    "features.36": {
+        "forward": 0.09777599945664406,
+        "backward": 0.19806400686502457,
+        "param": 0,
+        "output": 6422528
+    },
+    "avgpool": {
+        "forward": 0.21503999829292297,
+        "backward": 0.16025599837303162,
+        "param": 0,
+        "output": 6422528
+    },
+    "flatten": {
+        "forward": 0.02864000014960766,
+        "backward": 0.015359999611973763,
+        "param": 0,
+        "output": 6422528
+    },
+    "convolution.wrapped_classifier_0": {
+        "forward": 0.9605120122432709,
+        "backward": 1.4827519655227661,
+        "param": 411058176,
+        "output": 1048576
+    },
+    "classifier.2": {
+        "forward": 0.06457599997520447,
+        "backward": 0.024575999937951565,
+        "param": 0,
+        "output": 1048576
+    },
+    "convolution.wrapped_classifier_3": {
+        "forward": 0.1950720027089119,
+        "backward": 0.3097600042819977,
+        "param": 67125248,
+        "output": 1048576
+    },
+    "classifier.5": {
+        "forward": 0.03891199827194214,
+        "backward": 0.034304000437259674,
+        "param": 0,
+        "output": 1048576
+    },
+    "classifier.6": {
+        "forward": 0.09062400087714195,
+        "backward": 0.16230399906635284,
+        "param": 16388000,
+        "output": 256000
+    }
+}

@@ -1,0 +1,4 @@
+profile:
+python profiling_cnn.py --optimizer-config config/optimizer.yaml --output-file out
+train:
+torchrun --nproc_per_node=3 train_cnn.py --optimizer-config config/optimizer.yaml --spec checkpoint_file/t1.yaml
